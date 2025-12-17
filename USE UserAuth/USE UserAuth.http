@@ -1,0 +1,6 @@
+@USE_UserAuth_HostAddress = http://localhost:5169
+
+GET {{USE_UserAuth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
